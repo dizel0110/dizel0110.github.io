@@ -35,14 +35,14 @@ export default function Hero() {
       id="hero"
       ref={containerRef}
       style={{
-        minHeight: '100vh',
+        minHeight: '100svh',
         display: 'flex',
         flexDirection: 'column',
         justifyContent: 'center',
         alignItems: 'center',
         position: 'relative',
         overflow: 'hidden',
-        padding: 'clamp(2rem, 4vw, 4rem) 0',
+        padding: 'clamp(6.5rem, 12vw, 9rem) clamp(1rem, 4vw, 2rem) clamp(4rem, 8vw, 6rem)',
       }}
     >
       {/* Animated Background Elements - Kite Motion */}

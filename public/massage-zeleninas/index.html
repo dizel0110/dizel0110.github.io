@@ -106,6 +106,47 @@
     .card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #f1f5f9; }
     .card p { color: var(--muted); font-size: .92rem; }
 
+    /* Video portfolio */
+    .work { margin-top: 64px; }
+    .work-head { text-align: center; margin-bottom: 24px; }
+    .work-head .kicker {
+      display: inline-block; margin-bottom: 10px;
+      color: var(--accent-cyan); font-size: .72rem; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+    }
+    .work-head h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: 8px; }
+    .work-head p { max-width: 620px; margin: 0 auto; color: var(--muted); font-size: .95rem; }
+    .work-head a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .work-head a:hover { text-decoration: underline; }
+    .work-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px; margin-top: 28px;
+    }
+    .work-card {
+      display: flex; flex-direction: column; overflow: hidden;
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .video-wrap { aspect-ratio: 9 / 16; background: #000; }
+    .video-wrap video { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .work-body { padding: 16px 18px 20px; }
+    .work-body .tag {
+      display: block; margin-bottom: 6px;
+      color: var(--accent-cyan); font-size: .62rem; font-weight: 700;
+      letter-spacing: .12em;
+    }
+    .work-body h3 { font-size: 1.02rem; color: #f1f5f9; margin-bottom: 6px; }
+    .work-body p { color: var(--muted); font-size: .84rem; line-height: 1.55; }
+    .work-body .spec { display: block; margin-top: 10px; color: #64748b; font-size: .72rem; }
+
+    @media (max-width: 900px) {
+      .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .work { margin-top: 44px; }
+      .work-grid { grid-template-columns: 1fr; max-width: 360px; margin-left: auto; margin-right: auto; }
+    }
+
     /* Social networks */
     .socials { margin-top: 56px; }
     .socials h2 { font-size: 1.3rem; margin-bottom: 6px; text-align: center; }
@@ -202,6 +243,60 @@
         <div class="icon">🥗</div>
         <h3>Fitness Nutrition</h3>
         <p>Biomechanics and nutrition as the foundation of health and long-term rehabilitation.</p>
+      </div>
+    </section>
+
+    <!-- Video portfolio -->
+    <section class="work" id="work">
+      <div class="work-head">
+        <span class="kicker">Video portfolio</span>
+        <h2>Selected cuts. One visual language.</h2>
+        <p>
+          Technique breakdowns and recovery stories, cut for vertical platforms and
+          the web. Motion work also lives on
+          <a href="https://www.youtube.com/@LoopingReality" target="_blank" rel="noopener noreferrer">@LoopingReality</a>.
+        </p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card">
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" poster="/media/sbr/sbr-karaoke-poster.jpg">
+              <source src="/media/sbr/sbr-karaoke.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="work-body">
+            <span class="tag">FINAL CUT</span>
+            <h3>Karaoke Reel</h3>
+            <p>Word-synced lyrics with the current line highlighted, ending on a clean logo screen without platform plaques.</p>
+            <span class="spec">0:16 · 9:16 · 1080×1920 · H.264</span>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" poster="/media/sbr/sbr-layered-poster.jpg">
+              <source src="/media/sbr/sbr-layered.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="work-body">
+            <span class="tag">SOUND DESIGN</span>
+            <h3>Layered Audio</h3>
+            <p>Voice, instrumental bed and sound design rebuilt into a complete twenty-second vertical promo.</p>
+            <span class="spec">0:20 · 9:16 · 1080×1920 · H.264</span>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" poster="/media/sbr/sbr-master-poster.jpg">
+              <source src="/media/sbr/sbr-master.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="work-body">
+            <span class="tag">SOURCE MASTER</span>
+            <h3>Clean Master</h3>
+            <p>The clean source master: vertical footage without captions, ready for re-cuts and platform-specific versions.</p>
+            <span class="spec">0:20 · 9:16 · 1080×1920 · H.264</span>
+          </div>
+        </article>
       </div>
     </section>
 

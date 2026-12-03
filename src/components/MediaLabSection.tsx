@@ -10,18 +10,19 @@ const steps = [
 export default function MediaLabSection() {
   return (
     <section id="media-lab" style={{ padding: 'clamp(4rem, 8vw, 7rem) 0', position: 'relative' }}>
-      <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
-        transition={{ duration: 0.7 }}
-        className="glass-card"
-        style={{
-          maxWidth: '1100px',
-          margin: '0 auto',
-          padding: 'clamp(2rem, 5vw, 4rem)',
-        }}
-      >
+      <div className="container">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.7 }}
+          className="glass-card"
+          style={{
+            maxWidth: '1100px',
+            margin: '0 auto',
+            padding: 'clamp(1.5rem, 5vw, 4rem)',
+          }}
+        >
         <div style={{
           display: 'flex',
           alignItems: 'center',
@@ -104,7 +105,8 @@ export default function MediaLabSection() {
         >
           🎬 Open Media Lab →
         </a>
-      </motion.div>
+        </motion.div>
+      </div>
     </section>
   );
 }

@@ -141,10 +141,12 @@ export default function Navigation() {
             transition={{ duration: 0.3 }}
             style={{
               position: 'fixed',
-              top: 'clamp(4rem, 8vw, 5rem)',
+              top: 'clamp(5.25rem, 12vw, 6rem)',
               left: 'clamp(1rem, 2vw, 1.5rem)',
               right: 'clamp(1rem, 2vw, 1.5rem)',
               zIndex: 999,
+              maxHeight: 'calc(100svh - 6.5rem)',
+              overflowY: 'auto',
             }}
           >
             <div className="glass-card" style={{

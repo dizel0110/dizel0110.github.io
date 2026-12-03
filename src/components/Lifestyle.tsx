@@ -70,7 +70,7 @@ function VEntGymCard() {
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.7 }}
-      className="glass-card"
+      className="glass-card vent-gym-card"
       style={{
         gridColumn: 'span 5',
         padding: 'clamp(1.5rem, 3vw, 2.5rem)',
@@ -241,7 +241,7 @@ function PlayKiteCard() {
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true }}
       transition={{ duration: 0.8 }}
-      className="glass-card glass-card-hover"
+      className="glass-card glass-card-hover play-kite-card"
       style={{
         gridColumn: 'span 7',
         gridRow: 'span 2',

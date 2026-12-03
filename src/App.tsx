@@ -85,6 +85,7 @@ function Footer() {
         </p>
         <div style={{ 
           display: 'flex', 
+          flexWrap: 'wrap',
           gap: '1.5rem', 
           justifyContent: 'center',
           marginTop: '1.5rem',
