@@ -558,6 +558,284 @@ section[id] {
   margin-top: 0.35rem;
 }
 
+.sbr-crosslink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--glass-border);
+}
+
+.sbr-crosslink > span {
+  color: #64748b;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+}
+
+.sbr-crosslink a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--accent-cyan);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.sbr-crosslink a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   Video Lab — homepage routing plaques
+   ============================================ */
+
+.video-lab-section {
+  padding: clamp(3.5rem, 7vw, 6.5rem) 0;
+  position: relative;
+}
+
+.video-lab {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.video-lab-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.video-lab-kicker {
+  display: block;
+  color: var(--accent-seafoam);
+  font-size: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.video-lab-title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.1;
+  color: #f1f5f9;
+  margin-bottom: 0.75rem;
+}
+
+.video-lab-lede {
+  color: #94a3b8;
+  max-width: 620px;
+  font-size: 0.9rem;
+}
+
+.video-lab-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+  padding: 0.8rem 1.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(6, 182, 212, 0.35);
+  background: rgba(6, 182, 212, 0.08);
+  color: var(--accent-cyan);
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.video-lab-open:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-cyan);
+  background: rgba(6, 182, 212, 0.14);
+}
+
+.video-lab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.8rem, 1.5vw, 1.25rem);
+}
+
+.video-lab-route {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.03);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.video-lab-route:hover {
+  transform: translateY(-4px);
+  border-color: rgba(64, 224, 208, 0.45);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35), 0 0 30px rgba(6, 182, 212, 0.1);
+}
+
+.video-lab-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #000;
+}
+
+.video-lab-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease, opacity 0.3s ease;
+}
+
+.video-lab-route:hover .video-lab-media img {
+  transform: scale(1.045);
+  opacity: 0.86;
+}
+
+.video-lab-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 6, 23, 0.18) 0%,
+    transparent 38%,
+    rgba(2, 6, 23, 0.78) 100%
+  );
+  pointer-events: none;
+}
+
+.video-lab-badge {
+  position: absolute;
+  left: 0.8rem;
+  top: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(2, 6, 23, 0.72);
+  border: 1px solid var(--glass-border);
+  color: #e2e8f0;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(7px);
+}
+
+.video-lab-route.is-green .video-lab-badge {
+  color: var(--accent-green);
+  border-color: rgba(52, 211, 153, 0.3);
+}
+
+.video-lab-route.is-cyan .video-lab-badge {
+  color: var(--accent-cyan);
+  border-color: rgba(6, 182, 212, 0.3);
+}
+
+.video-lab-route.is-amber .video-lab-badge {
+  color: #fbbf24;
+  border-color: rgba(251, 191, 36, 0.3);
+}
+
+.video-lab-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 3px;
+  background: rgba(2, 6, 23, 0.72);
+  border: 1px solid rgba(64, 224, 208, 0.5);
+  color: #e2e8f0;
+  backdrop-filter: blur(7px);
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.video-lab-route:hover .video-lab-play {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: var(--gradient-sea);
+  border-color: transparent;
+  color: #04231f;
+}
+
+.video-lab-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem 1.1rem 1.15rem;
+}
+
+.video-lab-route-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #f1f5f9;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.video-lab-route-title svg {
+  color: var(--accent-cyan);
+  flex-shrink: 0;
+}
+
+.video-lab-copy {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.video-lab-meta {
+  color: #64748b;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  margin-top: 0.15rem;
+}
+
+.video-lab-foot {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  color: #64748b;
+  font-size: 0.68rem;
+}
+
+@media (max-width: 900px) {
+  .video-lab-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .video-lab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .video-lab-open {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .video-lab-foot {
+    flex-direction: column;
+  }
+}
+
 /* ============================================
    Responsive Styles
    ============================================ */

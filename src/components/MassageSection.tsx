@@ -116,7 +116,7 @@ export default function MassageSection() {
                   key={active.src}
                   controls
                   playsInline
-                  preload="metadata"
+                  preload="none"
                   poster={active.poster}
                   aria-label={`${active.title} — Smart Body Recovery`}
                 >
@@ -234,6 +234,14 @@ export default function MassageSection() {
                 );
               })}
             </div>
+          </div>
+
+          <div className="sbr-crosslink">
+            <span className="mono-text">MORE VIDEO WORK</span>
+            <a href="/medialab/">
+              Kite × AI · Fitness · Experiments
+              <ArrowUpRight size={14} />
+            </a>
           </div>
         </motion.div>
       </div>

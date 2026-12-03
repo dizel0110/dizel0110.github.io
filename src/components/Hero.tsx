@@ -264,7 +264,7 @@ export default function Hero() {
               e.currentTarget.style.boxShadow = 'none';
             }}
           >
-            🎬 Media Lab
+            🎬 Video Lab
           </a>
         </motion.div>
       </div>

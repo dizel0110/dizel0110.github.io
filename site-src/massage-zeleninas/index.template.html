@@ -138,6 +138,9 @@
     .work-body h3 { font-size: 1.02rem; color: #f1f5f9; margin-bottom: 6px; }
     .work-body p { color: var(--muted); font-size: .84rem; line-height: 1.55; }
     .work-body .spec { display: block; margin-top: 10px; color: #64748b; font-size: .72rem; }
+    .work-more { margin-top: 22px; text-align: center; font-size: .82rem; }
+    .work-more a { color: var(--accent-cyan); text-decoration: none; font-weight: 600; }
+    .work-more a:hover { text-decoration: underline; }
 
     @media (max-width: 900px) {
       .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -260,7 +263,7 @@
       <div class="work-grid">
         <article class="work-card">
           <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="/media/sbr/sbr-karaoke-poster.jpg">
+            <video controls playsinline preload="none" poster="/media/sbr/sbr-karaoke-poster.jpg">
               <source src="/media/sbr/sbr-karaoke.mp4" type="video/mp4" />
             </video>
           </div>
@@ -273,7 +276,7 @@
         </article>
         <article class="work-card">
           <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="/media/sbr/sbr-layered-poster.jpg">
+            <video controls playsinline preload="none" poster="/media/sbr/sbr-layered-poster.jpg">
               <source src="/media/sbr/sbr-layered.mp4" type="video/mp4" />
             </video>
           </div>
@@ -286,7 +289,7 @@
         </article>
         <article class="work-card">
           <div class="video-wrap">
-            <video controls playsinline preload="metadata" poster="/media/sbr/sbr-master-poster.jpg">
+            <video controls playsinline preload="none" poster="/media/sbr/sbr-master-poster.jpg">
               <source src="/media/sbr/sbr-master.mp4" type="video/mp4" />
             </video>
           </div>
@@ -298,6 +301,9 @@
           </div>
         </article>
       </div>
+      <p class="work-more">
+        <a href="/medialab/">Kite × AI, fitness and experiments in the Video Lab →</a>
+      </p>
     </section>
 
     <!-- Social networks -->

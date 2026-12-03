@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import Lenis from 'lenis';
 import Hero from './components/Hero';
 import MassageSection from './components/MassageSection';
-import MediaLabSection from './components/MediaLabSection';
+import VideoLabSection from './components/VideoLabSection';
 import TechnicalCore from './components/TechnicalCore';
 import Lifestyle from './components/Lifestyle';
 import KnowledgeBase from './components/KnowledgeBase';
@@ -40,7 +40,7 @@ function App() {
       <main>
         <Hero />
         <MassageSection />
-        <MediaLabSection />
+        <VideoLabSection />
         <TechnicalCore />
         <Lifestyle />
         <KnowledgeBase />
@@ -149,6 +149,19 @@ function Footer() {
             onMouseLeave={(e) => e.currentTarget.style.color = '#94a3b8'}
           >
             Telegram
+          </a>
+          <a
+            href="/medialab/"
+            className="mono-text"
+            style={{
+              color: '#94a3b8',
+              textDecoration: 'none',
+              transition: 'color 0.3s',
+            }}
+            onMouseEnter={(e) => e.currentTarget.style.color = 'var(--accent-cyan)'}
+            onMouseLeave={(e) => e.currentTarget.style.color = '#94a3b8'}
+          >
+            Video Lab
           </a>
         </div>
       </motion.div>

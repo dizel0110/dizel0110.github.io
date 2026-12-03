@@ -1,5 +1,5 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { Dumbbell, Wind, Heart, TrendingUp, Instagram, Facebook, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, Clapperboard, Dumbbell, Wind, Heart, TrendingUp, Instagram, Facebook, ExternalLink } from 'lucide-react';
 import { useRef } from 'react';
 
 export default function Lifestyle() {
@@ -216,13 +216,47 @@ function VEntGymCard() {
             Week 12
           </span>
         </div>
+
+        <a
+          href="/medialab/#fitness"
+          className="mono-text"
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '0.45rem',
+            marginTop: '1.15rem',
+            padding: '0.55rem 0.9rem',
+            borderRadius: '999px',
+            border: '1px solid rgba(239, 68, 68, 0.3)',
+            background: 'rgba(239, 68, 68, 0.08)',
+            color: '#fca5a5',
+            fontSize: '0.75rem',
+            fontWeight: 600,
+            textDecoration: 'none',
+            transition: 'border-color 0.2s, background 0.2s, transform 0.2s',
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.borderColor = '#ef4444';
+            e.currentTarget.style.background = 'rgba(239, 68, 68, 0.16)';
+            e.currentTarget.style.transform = 'translateY(-1px)';
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.borderColor = 'rgba(239, 68, 68, 0.3)';
+            e.currentTarget.style.background = 'rgba(239, 68, 68, 0.08)';
+            e.currentTarget.style.transform = 'translateY(0)';
+          }}
+        >
+          <Clapperboard size={14} />
+          0:35 Transformation film
+          <ArrowUpRight size={14} />
+        </a>
       </div>
     </motion.div>
   );
 }
 
 function PlayKiteCard() {
-  const containerRef = useRef<HTMLAnchorElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ['start end', 'end start'],
@@ -232,11 +266,8 @@ function PlayKiteCard() {
   const opacity = useTransform(scrollYProgress, [0, 0.3, 0.7, 1], [0.6, 1, 1, 0.8]);
 
   return (
-    <motion.a
+    <motion.div
       ref={containerRef}
-      href="https://www.playkite.com/"
-      target="_blank"
-      rel="noopener noreferrer"
       initial={{ opacity: 0, scale: 0.95 }}
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true }}
@@ -251,7 +282,6 @@ function PlayKiteCard() {
         minHeight: 'clamp(350px, 50vh, 500px)',
         display: 'flex',
         flexDirection: 'column',
-        textDecoration: 'none',
       }}
     >
       {/* Animated Background - Water/Wind Effect */}
@@ -306,7 +336,15 @@ function PlayKiteCard() {
               </p>
             </div>
           </div>
-          <ExternalLink size={20} style={{ color: 'var(--accent-cyan)' }} />
+          <a
+            href="https://www.playkite.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="PlayKite Watersports website"
+            style={{ color: 'var(--accent-cyan)', display: 'flex' }}
+          >
+            <ExternalLink size={20} />
+          </a>
         </div>
 
         {/* Keywords */}
@@ -378,6 +416,76 @@ function PlayKiteCard() {
             </div>
           ))}
         </div>
+
+        {/* Cross-links without video preload */}
+        <div style={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          gap: '0.65rem',
+          marginTop: '1.35rem',
+        }}>
+          <a
+            href="/medialab/#kite"
+            className="mono-text"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.45rem',
+              padding: '0.55rem 0.95rem',
+              borderRadius: '999px',
+              border: '1px solid rgba(6, 182, 212, 0.35)',
+              background: 'rgba(6, 182, 212, 0.1)',
+              color: 'var(--accent-cyan)',
+              fontSize: '0.75rem',
+              fontWeight: 700,
+              textDecoration: 'none',
+              transition: 'border-color 0.2s, background 0.2s, transform 0.2s',
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.borderColor = 'var(--accent-cyan)';
+              e.currentTarget.style.background = 'rgba(6, 182, 212, 0.18)';
+              e.currentTarget.style.transform = 'translateY(-1px)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.borderColor = 'rgba(6, 182, 212, 0.35)';
+              e.currentTarget.style.background = 'rgba(6, 182, 212, 0.1)';
+              e.currentTarget.style.transform = 'translateY(0)';
+            }}
+          >
+            <Clapperboard size={14} />
+            Watch Kite × AI short
+            <ArrowUpRight size={14} />
+          </a>
+          <a
+            href="https://www.playkite.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mono-text"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.4rem',
+              padding: '0.55rem 0.9rem',
+              borderRadius: '999px',
+              border: '1px solid var(--glass-border)',
+              color: '#94a3b8',
+              fontSize: '0.75rem',
+              textDecoration: 'none',
+              transition: 'border-color 0.2s, color 0.2s',
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.borderColor = 'var(--accent-cyan)';
+              e.currentTarget.style.color = '#e2e8f0';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.borderColor = 'var(--glass-border)';
+              e.currentTarget.style.color = '#94a3b8';
+            }}
+          >
+            playkite.com
+            <ExternalLink size={13} />
+          </a>
+        </div>
       </div>
 
       {/* Decorative Elements */}
@@ -390,6 +498,7 @@ function PlayKiteCard() {
         borderRadius: '50%',
         background: 'radial-gradient(circle, rgba(64, 224, 208, 0.3) 0%, transparent 70%)',
         filter: 'blur(20px)',
+        pointerEvents: 'none',
       }} />
       <div style={{
         position: 'absolute',
@@ -400,8 +509,9 @@ function PlayKiteCard() {
         borderRadius: '50%',
         background: 'radial-gradient(circle, rgba(6, 182, 212, 0.25) 0%, transparent 70%)',
         filter: 'blur(30px)',
+        pointerEvents: 'none',
       }} />
-    </motion.a>
+    </motion.div>
   );
 }
 
